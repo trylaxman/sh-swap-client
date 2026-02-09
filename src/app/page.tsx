@@ -1,4 +1,4 @@
-import SwapWidget from "@/components/swap/SwapWidget";
+import SwapWidgetRoute from "@/components/swap/SwapWidgetRoute";
 
 export default function Home() {
   return (
@@ -34,7 +34,7 @@ export default function Home() {
 
         {/* center widget */}
         <section className="mx-auto flex max-w-6xl justify-center px-6 pb-20 pt-6">
-          <SwapWidget />
+          <SwapWidgetRoute />
         </section>
 
         {/* chat bubble */}
