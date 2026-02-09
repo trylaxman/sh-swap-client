@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import SwapWidgetRoute from "@/components/swap/SwapWidgetRoute";
 
 export default function Home() {
@@ -34,7 +35,9 @@ export default function Home() {
 
         {/* center widget */}
         <section className="mx-auto flex max-w-6xl justify-center px-6 pb-20 pt-6">
-          <SwapWidgetRoute />
+          <Suspense fallback={<div className="text-sm text-black/50">Loading…</div>}>
+            <SwapWidgetRoute />
+          </Suspense>
         </section>
 
         {/* chat bubble */}
